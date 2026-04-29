@@ -1,0 +1,40 @@
+<resources>
+    <string name="calories_per_100g">Per 100g - Calories: %1$s</string>
+    <string name="track_calories">Track\n[Your Calories]</string>
+    <string name="stay_properly_hydrated">Stay\n[Properly Hydrated]</string>
+    <string name="visualize_your_success">Visualize\n[Your Success]</string>
+    <string name="onboarding1_description">Just snap a photo and let AI do the rest Just snap a photo and let AI do the rest</string>
+    <string name="onboarding2_description">Set your daily water goal and monitor your intake to keep your body at its best</string>
+    <string name="onboarding3_description">Monitor your body's transformation and celebrate every milestone on your journey</string>
+    <string name="next">Next</string>
+
+    <string name="step_source_title">How did you find us?</string>
+    <string name="from_influencer">From an Influencer</string>
+    <string name="instagram">Instagram</string>
+    <string name="tiktok">TikTok</string>
+    <string name="youtube">YouTube</string>
+    <string name="app_store_search">App Store Search</string>
+    <string name="friends_family">Friends &amp; Family</string>
+
+    <string name="step_goal_title">What is your main goal?</string>
+    <string name="goal_lose_weight">Lose weight</string>
+    <string name="goal_eat_healthier">Eat healthier without losing weight</string>
+    <string name="goal_gain_weight">Gain weight</string>
+    <string name="goal_build_muscle">Build muscle</string>
+    <string name="goal_something_else">Something else</string>
+
+    <string name="month_january">January</string>
+    <string name="month_february">February</string>
+    <string name="month_march">March</string>
+    <string name="month_april">April</string>
+    <string name="month_may">May</string>
+    <string name="month_june">June</string>
+    <string name="month_july">July</string>
+    <string name="month_august">August</string>
+    <string name="month_september">September</string>
+    <string name="month_october">October</string>
+    <string name="month_november">November</string>
+    <string name="month_december">December</string>
+
+    <string name="enter_name">Enter name</string>
+</resources>
